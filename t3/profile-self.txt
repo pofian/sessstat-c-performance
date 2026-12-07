@@ -1,0 +1,398 @@
+--------------------------------------------------------------------------------
+Profile data file '/home/leemonada/Facultate/4An/ep/temabonus/t3/callgrind.out' (creator: callgrind-3.22.0)
+--------------------------------------------------------------------------------
+I1 cache: 
+D1 cache: 
+LL cache: 
+Timerange: Basic block 0 - 84060016
+Trigger: Program termination
+Profiled target:  /home/leemonada/Facultate/4An/ep/temabonus/code/sessstat-opt /home/leemonada/Facultate/4An/ep/temabonus/t3/profile.log (PID 49195, part 1)
+Events recorded:  Ir
+Events shown:     Ir
+Event sort order: Ir
+Thresholds:       99
+Include dirs:     
+User annotated:   
+Auto-annotation:  on
+
+--------------------------------------------------------------------------------
+Ir                   
+--------------------------------------------------------------------------------
+370,213,670 (100.0%)  PROGRAM TOTALS
+
+--------------------------------------------------------------------------------
+Ir                    file:function
+--------------------------------------------------------------------------------
+142,911,271 (38.60%)  ./stdio-common/./stdio-common/vfscanf-internal.c:__vfscanf_internal [/usr/lib/x86_64-linux-gnu/libc.so.6]
+ 52,592,194 (14.21%)  code/sessstat_t3_read.c:main [/home/leemonada/Facultate/4An/ep/temabonus/code/sessstat-opt]
+ 19,448,438 ( 5.25%)  ./stdio-common/./stdio-common/vfprintf-internal.c:__printf_buffer [/usr/lib/x86_64-linux-gnu/libc.so.6]
+ 16,495,820 ( 4.46%)  ./stdlib/../stdlib/strtol_l.c:____strtoul_l_internal [/usr/lib/x86_64-linux-gnu/libc.so.6]
+ 14,789,685 ( 3.99%)  ./stdio-common/./stdio-common/Xprintf_buffer_write.c:__printf_buffer_write [/usr/lib/x86_64-linux-gnu/libc.so.6]
+ 12,329,619 ( 3.33%)  ./stdlib/./stdlib/qsort.c:msort_with_tmp.part.0'2 [/usr/lib/x86_64-linux-gnu/libc.so.6]
+  9,900,000 ( 2.67%)  ./libio/./libio/genops.c:_IO_sputbackc [/usr/lib/x86_64-linux-gnu/libc.so.6]
+  7,866,282 ( 2.12%)  ./string/../sysdeps/x86_64/multiarch/memmove-vec-unaligned-erms.S:__memcpy_avx_unaligned_erms [/usr/lib/x86_64-linux-gnu/libc.so.6]
+  7,697,394 ( 2.08%)  ./string/../sysdeps/x86_64/multiarch/strchr-avx2.S:__strchrnul_avx2 [/usr/lib/x86_64-linux-gnu/libc.so.6]
+  6,807,701 ( 1.84%)  ./malloc/./malloc/malloc.c:_int_malloc [/usr/lib/x86_64-linux-gnu/libc.so.6]
+  6,284,560 ( 1.70%)  ./stdio-common/./stdio-common/vfprintf-process-arg.c:__printf_buffer
+  6,277,500 ( 1.70%)  ./libio/./libio/vsnprintf.c:__vsnprintf_internal [/usr/lib/x86_64-linux-gnu/libc.so.6]
+  5,838,654 ( 1.58%)  code/sessstat_t3_read.c:cmp_resp [/home/leemonada/Facultate/4An/ep/temabonus/code/sessstat-opt]
+  4,943,564 ( 1.34%)  ./string/../sysdeps/x86_64/multiarch/strlen-avx2.S:__strlen_avx2 [/usr/lib/x86_64-linux-gnu/libc.so.6]
+  4,850,000 ( 1.31%)  ./stdio-common/./stdio-common/printf-parse.h:__vfscanf_internal
+  3,848,127 ( 1.04%)  ./stdio-common/./stdio-common/Xprintf_buffer_done.c:__printf_buffer_done [/usr/lib/x86_64-linux-gnu/libc.so.6]
+  3,399,547 ( 0.92%)  ./malloc/./malloc/malloc.c:_int_free_merge_chunk [/usr/lib/x86_64-linux-gnu/libc.so.6]
+  3,100,000 ( 0.84%)  ./debug/./debug/snprintf_chk.c:__snprintf_chk [/usr/lib/x86_64-linux-gnu/libc.so.6]
+  2,665,000 ( 0.72%)  ./stdio-common/./stdio-common/snprintf.c:snprintf [/usr/lib/x86_64-linux-gnu/libc.so.6]
+  2,600,316 ( 0.70%)  ./malloc/./malloc/malloc.c:_int_free [/usr/lib/x86_64-linux-gnu/libc.so.6]
+  2,250,210 ( 0.61%)  ./malloc/./malloc/malloc.c:malloc [/usr/lib/x86_64-linux-gnu/libc.so.6]
+  2,115,205 ( 0.57%)  /usr/include/x86_64-linux-gnu/bits/stdio2.h:main
+  2,000,000 ( 0.54%)  ./libio/./libio/strops.c:_IO_str_init_static_internal [/usr/lib/x86_64-linux-gnu/libc.so.6]
+  1,900,000 ( 0.51%)  ./stdio-common/./stdio-common/isoc99_sscanf.c:__isoc99_sscanf [/usr/lib/x86_64-linux-gnu/libc.so.6]
+  1,825,167 ( 0.49%)  ./stdio-common/./stdio-common/printf-parse.h:__printf_buffer
+  1,783,442 ( 0.48%)  ./malloc/./malloc/malloc.c:_int_free_maybe_consolidate [/usr/lib/x86_64-linux-gnu/libc.so.6]
+  1,638,628 ( 0.44%)  ./string/../sysdeps/x86_64/multiarch/strcmp-avx2.S:__strcmp_avx2 [/usr/lib/x86_64-linux-gnu/libc.so.6]
+  1,600,000 ( 0.43%)  ./libio/./libio/genops.c:__uflow [/usr/lib/x86_64-linux-gnu/libc.so.6]
+  1,484,789 ( 0.40%)  ./stdlib/./stdlib/qsort.c:indirect_msort_with_tmp [/usr/lib/x86_64-linux-gnu/libc.so.6]
+  1,450,029 ( 0.39%)  ./libio/./libio/genops.c:_IO_setb [/usr/lib/x86_64-linux-gnu/libc.so.6]
+  1,417,500 ( 0.38%)  ./libio/../include/printf_buffer.h:__vsnprintf_internal
+  1,400,157 ( 0.38%)  ./malloc/./malloc/malloc.c:free [/usr/lib/x86_64-linux-gnu/libc.so.6]
+  1,200,000 ( 0.32%)  ./libio/./libio/genops.c:_IO_no_init [/usr/lib/x86_64-linux-gnu/libc.so.6]
+  1,199,652 ( 0.32%)  ./malloc/./malloc/malloc.c:unlink_chunk.isra.0 [/usr/lib/x86_64-linux-gnu/libc.so.6]
+  1,150,000 ( 0.31%)  ./libio/./libio/genops.c:_IO_old_init [/usr/lib/x86_64-linux-gnu/libc.so.6]
+  1,100,000 ( 0.30%)  ./stdio-common/../include/scratch_buffer.h:__vfscanf_internal
+    810,252 ( 0.22%)  ???:0x0000000004889590 [???]
+    750,000 ( 0.20%)  ./libio/./libio/genops.c:_IO_default_uflow [/usr/lib/x86_64-linux-gnu/libc.so.6]
+    750,000 ( 0.20%)  ./libio/./libio/strops.c:_IO_str_underflow [/usr/lib/x86_64-linux-gnu/libc.so.6]
+    750,000 ( 0.20%)  ./stdio-common/../libio/strfile.h:__isoc99_sscanf
+    712,119 ( 0.19%)  ./stdlib/./stdlib/qsort.c:msort_with_tmp.part.0 [/usr/lib/x86_64-linux-gnu/libc.so.6]
+    674,400 ( 0.18%)  ???:0x00000000048896b0 [???]
+    650,026 ( 0.18%)  ./nptl/./nptl/libc-cleanup.c:__libc_cleanup_push_defer [/usr/lib/x86_64-linux-gnu/libc.so.6]
+    608,067 ( 0.16%)  ./stdio-common/../string/bits/string_fortified.h:__printf_buffer_write
+    505,080 ( 0.14%)  ???:0x0000000004889500 [???]
+    500,000 ( 0.14%)  ./stdlib/../stdlib/strtol.c:__strtoul_internal [/usr/lib/x86_64-linux-gnu/libc.so.6]
+
+--------------------------------------------------------------------------------
+-- Auto-annotated source: /usr/include/x86_64-linux-gnu/bits/stdio2.h
+--------------------------------------------------------------------------------
+Ir                 
+
+-- line 46 ----------------------------------------
+        .           }
+        .           
+        .           #if defined __USE_ISOC99 || defined __USE_UNIX98
+        .           # ifdef __va_arg_pack
+        .           __fortify_function int
+        .           __NTH (snprintf (char *__restrict __s, size_t __n,
+        .           		 const char *__restrict __fmt, ...))
+        .           {
+2,115,000 ( 0.57%)    return __builtin___snprintf_chk (__s, __n, __USE_FORTIFY_LEVEL - 1,
+38,275,000 (10.34%)  => ???:0x00000000001091b0 (102,500x)
+37,857,924 (10.23%)  => ???:0x0000000000109160 (100,000x)
+        .           				   __glibc_objsize (__s), __fmt,
+        .           				   __va_arg_pack ());
+        .           }
+        .           # elif !defined __cplusplus
+        .           #  define snprintf(str, len, ...) \
+        .             __builtin___snprintf_chk (str, len, __USE_FORTIFY_LEVEL - 1,		      \
+        .           			    __glibc_objsize (str), __VA_ARGS__)
+        .           # endif
+-- line 62 ----------------------------------------
+-- line 78 ----------------------------------------
+        .           {
+        .             return __fprintf_chk (__stream, __USE_FORTIFY_LEVEL - 1, __fmt,
+        .           			__va_arg_pack ());
+        .           }
+        .           
+        .           __fortify_function int
+        .           printf (const char *__restrict __fmt, ...)
+        .           {
+      205 ( 0.00%)    return __printf_chk (__USE_FORTIFY_LEVEL - 1, __fmt, __va_arg_pack ());
+   47,643 ( 0.01%)  => ???:0x0000000000109220 (33x)
+        .           }
+        .           # elif !defined __cplusplus
+        .           #  define printf(...) \
+        .             __printf_chk (__USE_FORTIFY_LEVEL - 1, __VA_ARGS__)
+        .           #  define fprintf(stream, ...) \
+        .             __fprintf_chk (stream, __USE_FORTIFY_LEVEL - 1, __VA_ARGS__)
+        .           # endif
+        .           
+-- line 94 ----------------------------------------
+
+--------------------------------------------------------------------------------
+-- Auto-annotated source: code/sessstat_t3_read.c
+--------------------------------------------------------------------------------
+Ir                  
+
+-- line 76 ----------------------------------------
+         .           /** Reads one line. Returns the length, or 0 at end of file. */
+         .           static long read_line(struct line_reader *reader, char *buf, size_t cap)
+         .           {
+         .           	size_t n = 0;
+         .           
+         .           	for (;;) {
+         .           		char c;
+         .           
+ 7,197,462 ( 1.94%)  		if (reader->pos == reader->len) {
+         .           			ssize_t r;
+         .           
+         .           			do {
+         .           				r = read(reader->fd, reader->data, sizeof reader->data);
+       110 ( 0.00%)  			} while (r < 0 && errno == EINTR);
+         .           
+        55 ( 0.00%)  			if (r == 0)
+         .           				break;
+         .           			if (r < 0) {
+         .           				perror("read");
+         .           				exit(1);
+         .           			}
+         .           			reader->pos = 0;
+    50,217 ( 0.01%)  			reader->len = (size_t)r;
+         .           		}
+         .           
+14,094,696 ( 3.81%)  		c = reader->data[reader->pos++];
+ 7,047,402 ( 1.90%)  		if (c == '\n')
+         .           			break;
+ 6,947,402 ( 1.88%)  		if (n + 1 < cap)
+10,421,103 ( 2.81%)  			buf[n++] = c;
+         .           	}
+    50,001 ( 0.01%)  	buf[n] = '\0';
+         .           	return (long)n;
+         .           }
+         .           
+         .           /** Hash an IP address string */
+         .           static unsigned hash_ip(const char *ip)
+         .           {
+    50,000 ( 0.01%)  	unsigned h = 2166136261u;  /* FNV-1a over the dotted-quad text */
+         .           
+ 1,684,177 ( 0.45%)  	while (*ip) {
+   956,118 ( 0.26%)  		h ^= (unsigned char)*ip++;
+   478,059 ( 0.13%)  		h *= 16777619u;
+         .           	}
+         .           	return h;
+         .           }
+         .           
+         .           /**
+         .            * Find the row for this client, adding it on first sight.
+         .            *
+         .            * Open addressing with linear probing. The key is still the IP text; hashing
+         .            * the packed 32-bit address (inet_aton) is a separate step, kept out of this
+         .            * change on purpose so that each version can be measured on its own. */
+         .           static struct client_entry *find_add_client_entry(const char *ip)
+         .           {
+   150,000 ( 0.04%)  	unsigned h = hash_ip(ip) & (HASH_SLOTS - 1);
+         .           
+         .           	for (;;) {
+    50,001 ( 0.01%)  		uint32_t b = client_buckets[h];
+   100,000 ( 0.03%)  		if (!b)
+         .           			break; /* slot is free, will use it below to add the entry */
+   475,000 ( 0.13%)  		if (strcmp(client_tbl[b - 1].ip, ip) == 0)
+ 1,083,425 ( 0.29%)  => ???:0x00000000001091f0 (47,500x)
+         .           			/* already found, return it */
+         .           			return &client_tbl[b - 1];
+         .           		// current slot is occupied for a different client... try the next slot!
+         .           		h = (h + 1) & (HASH_SLOTS - 1);
+         .           	}
+         .           
+     7,500 ( 0.00%)  	if (client_nkeys == MAX_CLIENT_KEYS) {
+         .           		fprintf(stderr, "sessstat: too many distinct clients\n");
+         .           		exit(1);
+         .           	}
+     7,500 ( 0.00%)  	snprintf(client_tbl[client_nkeys].ip, IP_STR_LEN, "%s", ip);
+    15,000 ( 0.00%)  	client_tbl[client_nkeys].reqs = 0;
+         .           	client_tbl[client_nkeys].bytes = 0;
+    10,000 ( 0.00%)  	client_buckets[h] = (uint32_t)(++client_nkeys);
+     7,500 ( 0.00%)  	return &client_tbl[client_nkeys - 1];
+         .           }
+         .           
+         .           static void store_resp_entry(const char *ip, const char *path, unsigned long bytes)
+         .           {
+   150,000 ( 0.04%)  	struct resp_node *n = malloc(sizeof *n);
+ 9,460,425 ( 2.56%)  => ???:0x0000000000109200 (50,000x)
+   100,000 ( 0.03%)  	if (!n) {
+         .           		perror("malloc");
+         .           		exit(1);
+         .           	}
+         .           
+         .           	snprintf(n->data.ip, sizeof n->data.ip, "%s", ip);
+         .           	snprintf(n->data.path, sizeof n->data.path, "%s", path);
+    50,000 ( 0.01%)  	n->data.bytes = bytes;
+   100,000 ( 0.03%)  	n->next = responses;
+   100,000 ( 0.03%)  	responses = n;
+         .           }
+         .           
+         .           static int cmp_reqs(const void *a, const void *b)
+    24,580 ( 0.01%)  {
+         .           	const struct client_entry *x = a, *y = b;
+         .           
+    73,740 ( 0.02%)  	if (x->reqs != y->reqs)
+    24,483 ( 0.01%)  		return x->reqs < y->reqs ? 1 : -1;	/* descending */
+    16,419 ( 0.00%)  	return strcmp(x->ip, y->ip);
+   410,176 ( 0.11%)  => ???:0x00000000001091f0 (16,419x)
+     8,161 ( 0.00%)  }
+         .           
+         .           static int cmp_bytes(const void *a, const void *b)
+    25,164 ( 0.01%)  {
+         .           	const struct client_entry *x = a, *y = b;
+         .           
+    75,492 ( 0.02%)  	if (x->bytes != y->bytes)
+    75,489 ( 0.02%)  		return x->bytes < y->bytes ? 1 : -1;
+         1 ( 0.00%)  	return strcmp(x->ip, y->ip);
+        22 ( 0.00%)  => ???:0x00000000001091f0 (1x)
+    25,163 ( 0.01%)  }
+         .           
+         .           static int cmp_resp(const void *a, const void *b)
+   776,995 ( 0.21%)  {
+         .           	const struct http_entry *x = a, *y = b;
+         .           	int c;
+         .           
+ 2,154,120 ( 0.58%)  	if (x->bytes != y->bytes)
+ 2,118,747 ( 0.57%)  		return x->bytes < y->bytes ? 1 : -1;
+    11,791 ( 0.00%)  	c = strcmp(x->ip, y->ip);
+   296,356 ( 0.08%)  => ???:0x00000000001091f0 (11,791x)
+    23,582 ( 0.01%)  	if (c)
+         .           		return c;
+         9 ( 0.00%)  	return strcmp(x->path, y->path);
+        77 ( 0.00%)  => ???:0x00000000001091f0 (3x)
+   753,410 ( 0.20%)  }
+         .           
+         .           static void report_top_clients(void)
+         .           {
+         .           	size_t i;
+         .           
+         5 ( 0.00%)  	qsort(client_tbl, client_nkeys, sizeof *client_tbl, cmp_bytes);
+   899,033 ( 0.24%)  => ???:0x0000000000109190 (1x)
+         .           	printf("== top %d clients by bytes\n", TOP_N);
+        75 ( 0.00%)  	for (i = 0; i < client_nkeys && i < TOP_N; i++)
+         .           		printf("%-15s %12lu %10lu\n", client_tbl[i].ip, client_tbl[i].bytes,
+        20 ( 0.00%)  		       client_tbl[i].reqs);
+         .           
+         4 ( 0.00%)  	qsort(client_tbl, client_nkeys, sizeof *client_tbl, cmp_reqs);
+ 1,243,607 ( 0.34%)  => ???:0x0000000000109190 (1x)
+         .           	printf("== top %d clients by requests\n", TOP_N);
+        66 ( 0.00%)  	for (i = 0; i < client_nkeys && i < TOP_N; i++)
+         .           		printf("%-15s %12lu %10lu\n", client_tbl[i].ip, client_tbl[i].reqs,
+        20 ( 0.00%)  		       client_tbl[i].bytes);
+         .           }
+         .           
+         .           static void report_top_responses(void)
+         .           {
+         .           	struct resp_node *n;
+         .           	struct http_entry *arr;
+         1 ( 0.00%)  	size_t cnt = 0, i = 0;
+         .           
+   150,005 ( 0.04%)  	for (n = responses; n; n = n->next)
+    50,000 ( 0.01%)  		cnt++;
+         5 ( 0.00%)  	arr = malloc(cnt * sizeof *arr);
+       312 ( 0.00%)  => ???:0x0000000000109200 (1x)
+         4 ( 0.00%)  	if (!arr) {
+         .           		perror("malloc");
+         .           		exit(1);
+         .           	}
+         .           	/* Clone the linked into an array for sorting */
+   200,000 ( 0.05%)  	for (n = responses; n; n = n->next) {
+   150,000 ( 0.04%)  		snprintf(arr[i].ip, IP_STR_LEN, "%s", n->data.ip);
+    50,000 ( 0.01%)  		snprintf(arr[i].path, MAX_PATH_LEN, "%s", n->data.path);
+   100,000 ( 0.03%)  		arr[i].bytes = n->data.bytes;
+         .           		i++;
+         .           	}
+         7 ( 0.00%)  	qsort(arr, cnt, sizeof *arr, cmp_resp);
+25,337,785 ( 6.84%)  => ???:0x0000000000109190 (1x)
+         .           	printf("== top %d responses\n", TOP_N);
+        63 ( 0.00%)  	for (i = 0; i < cnt && i < TOP_N; i++)
+         .           		printf("%-15s %8lu %s\n", arr[i].ip, arr[i].bytes, arr[i].path);
+         2 ( 0.00%)  	free(arr);
+        74 ( 0.00%)  => ???:0x0000000000109170 (1x)
+         .           
+   100,004 ( 0.03%)  	while (responses) {
+   100,000 ( 0.03%)  		n = responses->next;
+    50,000 ( 0.01%)  		free(responses);
+10,632,483 ( 2.87%)  => ???:0x0000000000109170 (50,000x)
+    50,000 ( 0.01%)  		responses = n;
+         .           	}
+         .           }
+         .           
+         .           int main(int argc, char **argv)
+        76 ( 0.00%)  {
+         .           	char line[MAX_LINE_LEN];
+         .           	struct line_reader reader;
+         .           	int fd;
+         .           
+         2 ( 0.00%)  	if (argc != 2) {
+         .           		fprintf(stderr, "usage: %s <access.log>\n", argv[0]);
+         .           		return 1;
+         .           	}
+         .           	fd = open(argv[1], O_RDONLY);
+         2 ( 0.00%)  	if (fd < 0) {
+         .           		perror("open");
+         .           		return 1;
+         .           	}
+         2 ( 0.00%)  	reader.fd = fd;
+         3 ( 0.00%)  	reader.pos = 0;
+         .           	reader.len = 0;
+         .           
+         4 ( 0.00%)  	client_tbl = calloc(MAX_CLIENT_KEYS, sizeof *client_tbl);
+     1,991 ( 0.00%)  => ???:0x00000000001091e0 (1x)
+         3 ( 0.00%)  	if (!client_tbl) {
+         .           		perror("calloc");
+         .           		return 1;
+         .           	}
+         .           
+    50,001 ( 0.01%)  	while (read_line(&reader, line, sizeof line) > 0) {
+         .           		char ip[IP_STR_LEN], method[16], path[MAX_PATH_LEN];
+         .           		unsigned long status, bytes;
+         .           		struct client_entry *e;
+         .           
+   900,000 ( 0.24%)  		if (sscanf(line, "%23s %15s %191s %lu %lu",
+190,457,091 (51.45%)  => ???:0x0000000000109210 (50,000x)
+         .           			   ip, method, path, &status, &bytes) != 5)
+         .           			continue;
+         .           
+         .           		e = find_add_client_entry(ip);
+   145,000 ( 0.04%)  		e->reqs++;
+   197,500 ( 0.05%)  		e->bytes += bytes;
+         .           		store_resp_entry(ip, path, bytes);
+         .           	}
+         .           
+         2 ( 0.00%)  	close(fd);
+        10 ( 0.00%)  => ???:0x00000000001091c0 (1x)
+         .           	report_top_clients();
+         .           	report_top_responses();
+         2 ( 0.00%)  	free(client_tbl);
+        67 ( 0.00%)  => ???:0x0000000000109170 (1x)
+         .           
+         2 ( 0.00%)  	return 0;
+        11 ( 0.00%)  }
+
+--------------------------------------------------------------------------------
+The following files chosen for auto-annotation could not be found:
+--------------------------------------------------------------------------------
+  ./debug/./debug/snprintf_chk.c
+  ./libio/../include/printf_buffer.h
+  ./libio/./libio/genops.c
+  ./libio/./libio/strops.c
+  ./libio/./libio/vsnprintf.c
+  ./malloc/./malloc/malloc.c
+  ./nptl/./nptl/libc-cleanup.c
+  ./stdio-common/../include/scratch_buffer.h
+  ./stdio-common/../libio/strfile.h
+  ./stdio-common/../string/bits/string_fortified.h
+  ./stdio-common/./stdio-common/Xprintf_buffer_done.c
+  ./stdio-common/./stdio-common/Xprintf_buffer_write.c
+  ./stdio-common/./stdio-common/isoc99_sscanf.c
+  ./stdio-common/./stdio-common/printf-parse.h
+  ./stdio-common/./stdio-common/snprintf.c
+  ./stdio-common/./stdio-common/vfprintf-internal.c
+  ./stdio-common/./stdio-common/vfprintf-process-arg.c
+  ./stdio-common/./stdio-common/vfscanf-internal.c
+  ./stdlib/../stdlib/strtol.c
+  ./stdlib/../stdlib/strtol_l.c
+  ./stdlib/./stdlib/qsort.c
+  ./string/../sysdeps/x86_64/multiarch/memmove-vec-unaligned-erms.S
+  ./string/../sysdeps/x86_64/multiarch/strchr-avx2.S
+  ./string/../sysdeps/x86_64/multiarch/strcmp-avx2.S
+  ./string/../sysdeps/x86_64/multiarch/strlen-avx2.S
+
+--------------------------------------------------------------------------------
+Ir                  
+--------------------------------------------------------------------------------
+60,894,745 (16.45%)  events annotated
+

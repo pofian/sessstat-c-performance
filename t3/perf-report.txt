@@ -1,0 +1,103 @@
+# To display the perf.data header info, please use --header/--header-only options.
+#
+#
+# Total Lost Samples: 0
+#
+# Samples: 3  of event 'cpu_atom/cycles/u'
+# Event count (approx.): 367137
+#
+# Overhead  Symbol  IPC   [IPC Coverage]
+# ........  ......  ....................
+#
+
+
+# Samples: 1K of event 'cpu_core/cycles/u'
+# Event count (approx.): 1277703912
+#
+# Overhead  Symbol                   IPC   [IPC Coverage]
+# ........  .......................  ....................
+#
+    17.01%  [.] main                 -      -            
+            |          
+            |--8.28%--find_add_client_entry (inlined)
+            |          main
+            |          
+            |--4.14%--read_line (inlined)
+            |          main
+            |          
+            |--2.63%--report_top_responses (inlined)
+            |          main
+            |          
+             --1.29%--hash_ip (inlined)
+                       find_add_client_entry (inlined)
+                       main
+
+    11.15%  [.] cmp_resp             -      -            
+            |          
+            |--5.43%--msort_with_tmp.part.0
+            |          |          
+            |          |--2.64%--msort_with_tmp.part.0
+            |          |          |          
+            |          |          |--1.29%--msort_with_tmp (inlined)
+            |          |          |          msort_with_tmp.part.0
+            |          |          |          |          
+            |          |          |           --0.67%--msort_with_tmp (inlined)
+            |          |          |                     msort_with_tmp.part.0
+            |          |          |          
+            |          |           --0.99%--msort_with_tmp.part.0
+            |          |                     |          
+            |          |                      --0.56%--msort_with_tmp (inlined)
+            |          |                                msort_with_tmp.part.0
+            |          |          
+            |          |--2.23%--msort_with_tmp (inlined)
+            |          |          msort_with_tmp.part.0
+            |          |          |          
+            |          |          |--1.20%--msort_with_tmp (inlined)
+            |          |          |          msort_with_tmp.part.0
+            |          |          |          |          
+            |          |          |           --0.63%--msort_with_tmp.part.0
+            |          |          |          
+            |          |           --0.88%--msort_with_tmp.part.0
+            |          |                     |          
+            |          |                      --0.53%--msort_with_tmp (inlined)
+            |          |                                msort_with_tmp.part.0
+            |          |          
+            |           --0.57%--indirect_msort_with_tmp
+            |                     __GI___qsort_r
+            |                     printf (inlined)
+            |                     report_top_responses (inlined)
+            |                     main
+            |          
+            |--3.79%--msort_with_tmp (inlined)
+            |          msort_with_tmp.part.0
+            |          |          
+            |          |--2.19%--msort_with_tmp.part.0
+            |          |          |          
+            |          |          |--1.19%--msort_with_tmp.part.0
+            |          |          |          |          
+            |          |          |           --0.70%--msort_with_tmp.part.0
+            |          |          |          
+            |          |           --0.78%--msort_with_tmp (inlined)
+            |          |                     msort_with_tmp.part.0
+            |          |          
+            |           --1.26%--msort_with_tmp (inlined)
+            |                     msort_with_tmp.part.0
+            |                     |          
+            |                      --0.56%--msort_with_tmp.part.0
+            |          
+             --1.86%--indirect_msort_with_tmp
+                       __GI___qsort_r
+                       printf (inlined)
+                       report_top_responses (inlined)
+                       main
+
+     0.26%  [.] cmp_bytes            -      -            
+     0.14%  [.] cmp_reqs             -      -            
+     0.07%  [.] strcmp@plt           -      -            
+     0.07%  [.] __isoc99_sscanf@plt  -      -            
+     0.04%  [.] __snprintf_chk@plt   -      -            
+
+
+#
+# (Cannot load tips.txt file, please install perf!)
+#

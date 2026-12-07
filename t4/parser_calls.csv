@@ -1,0 +1,3 @@
+version,input_lines,sscanf_calls
+T3 buffered read,50000,50000
+T4 manual parser,50000,0

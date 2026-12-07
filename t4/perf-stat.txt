@@ -1,0 +1,35 @@
+# started on Mon Dec  7 19:19:05 2026
+
+
+ Performance counter stats for 'taskset -c 1 /home/leemonada/Facultate/4An/ep/temabonus/code/sessstat-opt /home/leemonada/Facultate/4An/ep/temabonus/code/access.log':
+
+                 1      context-switches                 #      3.0 cs/sec  cs_per_second     
+                 1      cpu-migrations                   #      3.0 migrations/sec  migrations_per_second
+            48,399      page-faults                      # 145584.1 faults/sec  page_faults_per_second
+            332.45 msec task-clock                       #      1.0 CPUs  CPUs_utilized       
+        11,451,213      cpu_core/L1-dcache-load-misses/  #      nan %  l1d_miss_rate            (79.57%)
+         6,444,802      cpu_core/LLC-loads/              #     70.0 %  llc_miss_rate            (69.93%)
+         5,538,132      cpu_core/branch-misses/          #      1.2 %  branch_miss_rate         (60.13%)
+       474,094,595      cpu_core/branches/               #   1426.1 M/sec  branch_frequency     (60.15%)
+     1,193,061,750      cpu_core/cpu-cycles/             #      3.6 GHz  cycles_frequency       (60.14%)
+     2,151,155,074      cpu_core/instructions/           #      1.8 instructions  insn_per_cycle  (50.06%)
+         1,057,650      cpu_atom/LLC-loads/              #      0.0 %  llc_miss_rate            (0.02%)
+         5,386,359      cpu_atom/branch-misses/          #      4.1 %  branch_miss_rate         (0.15%)
+       131,089,362      cpu_atom/branches/               #    394.3 M/sec  branch_frequency     (0.15%)
+       852,399,062      cpu_atom/cpu-cycles/             #      2.6 GHz  cycles_frequency       (0.15%)
+       727,467,263      cpu_atom/instructions/           #      0.8 instructions  insn_per_cycle  (0.14%)
+             TopdownL1 (cpu_core)                        #      8.5 %  tma_bad_speculation    
+                                                         #     18.3 %  tma_frontend_bound       (79.55%)
+                                                         #     38.4 %  tma_backend_bound      
+                                                         #     34.8 %  tma_retiring             (79.55%)
+             TopdownL1 (cpu_atom)                        #      nan %  tma_backend_bound        (0.00%)
+                                                         #      nan %  tma_frontend_bound       (0.00%)
+                                                         #      nan %  tma_bad_speculation    
+                                                         #      nan %  tma_retiring             (0.00%)
+
+       0.338052425 seconds time elapsed
+
+       0.272084000 seconds user
+       0.066020000 seconds sys
+
+

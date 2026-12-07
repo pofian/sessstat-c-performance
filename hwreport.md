@@ -47,6 +47,8 @@ ssize_t r = read(fd, &c, 1);
 
 The hypothesis was that calling `read` for every character caused the dominant kernel/syscall overhead. If all system time disappeared, Amdahl's law gives a hypothetical limit of `1 / (1 - 0.792) ≈ 4.81×`. This is the limit for removing that cost alone, not a promise for a change that may also reduce user-space work.
 
+A low-cost candidate was to read blocks into a 64 KiB buffer and scan lines from memory. Before implementing it, the kernel-only Amdahl estimate suggested about 4–5× if the system-time fraction were eliminated; the measured change could exceed that estimate if it also reduced user-space work.
+
 Commands:
 
 ```sh
@@ -69,7 +71,7 @@ Command: `python3 t2/measure.py`.
 
 I replaced byte-at-a-time input with a 64 KiB buffered reader in a separate source file. Correctness was checked with `make -C code -B check SRC=sessstat_t3_read.c`. At 400k requests, the median fell from 7.166 s (T2) to 0.409 s: **17.53×** faster; across all points the speedup was 15.51–17.56×.
 
-The result exceeds the 4.81× Amdahl limit calculated for eliminating system time alone. The change did not only remove kernel calls: it also reduced the user-space cost of the per-character loop. The T3 `/usr/bin/time` measurement fell to about 0.40 s wall, 0.33 s user, and 0.06 s system. After the change, `read` fell to 441 calls in the sample, and `sscanf` became the dominant Callgrind cost (38.60% of simulated instructions).
+The result exceeds the 4.81× Amdahl estimate calculated for eliminating system time alone. The change did not only remove kernel calls: it also reduced the user-space cost of the per-character loop. The T3 `/usr/bin/time` measurement fell to about 0.40 s wall, 0.33 s user, and 0.06 s system. After the change, `read` fell to 441 calls in the sample, and `sscanf` became the dominant Callgrind cost (38.60% of simulated instructions).
 
 Commands: `make -C code -B check SRC=sessstat_t3_read.c`; `python3 t3/measure.py`.
 
@@ -77,9 +79,9 @@ Commands: `make -C code -B check SRC=sessstat_t3_read.c`; `python3 t3/measure.py
 
 ## T4 — Reducing parsing cost
 
-The post-T3 profile identified `sscanf` as a user-space hotspot. I kept the T3 reader and replaced `sscanf` with a manual parser, a change distinct from reducing syscalls. The theoretical estimate derived from Callgrind's share (38.60% of `Ir`) is an upper bound of `1 / (1 - 0.386) ≈ 1.63×`; because the remaining per-line work is unchanged, I expected a gain below this bound.
+The post-T3 profile identified `sscanf` as a user-space hotspot. I kept the T3 reader and replaced `sscanf` with a manual parser, a change distinct from reducing syscalls. The theoretical estimate derived from Callgrind's share (38.60% of `Ir`) gives an idealized upper bound of `1 / (1 - 0.386) ≈ 1.63×`; the plausible range is therefore 1.0–1.63×, with a practical gain below the idealized ceiling because the remaining per-line work is unchanged.
 
-On 50,000 lines, the call count fell from 50,000 to zero. At 400k requests, the median fell from 0.409 s (T3) to 0.326 s (T4), an incremental speedup of **1.25×**; across all points, speedup over T3 was 1.25–1.44×. This is below the theoretical limit, consistent with the parser leaving the rest of the per-line work intact. The digest remained identical.
+On 50,000 lines, the call count fell from 50,000 to zero. At 400k requests, the median fell from 0.409 s (T3) to 0.326 s (T4), an incremental speedup of **1.25×**; across all points, speedup over T3 was 1.25–1.44×. This is within the predicted range and below the idealized ceiling, consistent with the parser leaving the rest of the per-line work intact. The post-T4 `perf` profile's top symbols were `main` (19.85%), `cmp_resp` (15.55%), and `parse_word` (9.47%): the parsing hotspot was reduced, and response ranking became a prominent remaining cost. The digest remained identical.
 
 Commands: `make -C code -B check SRC=sessstat_t4_parse.c`; `python3 t4/measure.py`.
 

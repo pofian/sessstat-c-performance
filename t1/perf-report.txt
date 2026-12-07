@@ -1,0 +1,70 @@
+# To display the perf.data header info, please use --header/--header-only options.
+#
+#
+# Total Lost Samples: 0
+#
+# Samples: 5  of event 'cpu_atom/cycles/u'
+# Event count (approx.): 680858
+#
+# Overhead  Symbol  IPC   [IPC Coverage]
+# ........  ......  ....................
+#
+
+
+# Samples: 29K of event 'cpu_core/cycles/u'
+# Event count (approx.): 4407820228
+#
+# Overhead  Symbol                   IPC   [IPC Coverage]
+# ........  .......................  ....................
+#
+    19.46%  [.] main                 -      -            
+            |          
+            |--12.74%--read_line (inlined)
+            |          main
+            |          
+            |--4.59%--find_add_client_entry (inlined)
+            |          main
+            |          
+            |--0.77%--report_top_responses (inlined)
+            |          main
+            |          
+             --0.63%--read (inlined)
+                       read_line (inlined)
+                       main
+
+     3.67%  [.] cmp_resp             -      -            
+            |          
+            |--1.63%--msort_with_tmp.part.0
+            |          |          
+            |          |--0.74%--msort_with_tmp (inlined)
+            |          |          msort_with_tmp.part.0
+            |          |          
+            |           --0.72%--msort_with_tmp.part.0
+            |          
+            |--1.42%--msort_with_tmp (inlined)
+            |          msort_with_tmp.part.0
+            |          |          
+            |          |--0.62%--msort_with_tmp.part.0
+            |          |          
+            |           --0.58%--msort_with_tmp (inlined)
+            |                     msort_with_tmp.part.0
+            |          
+             --0.55%--indirect_msort_with_tmp
+                       __GI___qsort_r
+                       printf (inlined)
+                       report_top_responses (inlined)
+                       main
+
+     1.22%  [.] read@plt             -      -            
+     0.05%  [.] cmp_bytes            -      -            
+     0.04%  [.] __isoc99_sscanf@plt  -      -            
+     0.02%  [.] cmp_reqs             -      -            
+     0.01%  [.] snprintf@plt         -      -            
+     0.01%  [.] strcmp@plt           -      -            
+     0.01%  [.] __snprintf_chk@plt   -      -            
+     0.01%  [.] malloc@plt           -      -            
+
+
+#
+# (Cannot load tips.txt file, please install perf!)
+#

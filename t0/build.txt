@@ -1,0 +1,5 @@
+make: Entering directory '/home/leemonada/Facultate/4An/ep/temabonus/code'
+cc -O2 -g -Wall -Wextra -o gen gen.c -lm
+cc -O2 -g -Wall -Wextra -o sessstat sessstat.c
+cc -O2 -g -Wall -Wextra -o sessstat-opt sessstat_opt.c
+make: Leaving directory '/home/leemonada/Facultate/4An/ep/temabonus/code'

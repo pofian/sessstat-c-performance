@@ -1,0 +1,8 @@
+version,source_csv,workload,threads,cpu_affinity,runs,min_s,median_s,max_s,spread_percent,speedup_vs_T2
+T2 baseline,t2/measurements.csv,"400k requests, 20k clients",1,CPU 1,5,7.043656,7.166404,7.227041,2.56,1.00
+T3 buffered reader,t3/measurements.csv,"400k requests, 20k clients",1,CPU 1,5,0.402304,0.408914,0.428683,6.45,17.53
+T4 buffered reader + manual parser,t4/measurements.csv,"400k requests, 20k clients",1,CPU 1,5,0.319342,0.326430,0.328541,2.82,21.95
+T5 buffered reader + top-10,t5/measurements.csv,"400k requests, 20k clients",1,CPU 1,10,0.086625,0.087740,0.090990,4.98,81.68
+"T6 parallel, 4 threads",t6/measurements.csv,"400k requests, 20k clients",4,CPUs 0-3,20,0.048687,0.050541,0.053716,9.95,141.79
+"T6 parallel, 8 threads",t6/measurements.csv,"400k requests, 20k clients",8,CPUs 0-7,20,0.040039,0.041453,0.052046,28.96,172.88
+Lower bound (wc -l),t5/measurements.csv,"400k requests, 20k clients",1,CPU 1,10,0.004431,0.004830,0.005741,27.11,1483.80

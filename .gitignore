@@ -1,2 +1,5 @@
 /explicatii.md
 /explicatii_scurt.md
+
+__pycache__/
+*.py[cod]
